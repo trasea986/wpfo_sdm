@@ -9,6 +9,8 @@ library(rnaturalearth)
 library(sf)
 library(corrplot)
 
+##travis writing junk for demo
+
 n_am <- ne_states(country = c("United States of America", "Canada"), returnclass = "sf")
 n_am_repro <- st_transform(n_am, projection)
 
